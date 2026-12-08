@@ -100,16 +100,16 @@
     }
     .paper {
       position: relative;
-      width: min(270px, 70%);
+      width: min(310px, 82%);
       min-height: 320px;
-      padding: 32px 28px;
+      padding: 32px 30px;
       background: var(--paper);
       box-shadow: 0 18px 45px rgba(38,53,45,.13);
       transform: rotate(2deg);
     }
     .paper-label { color: var(--green); font-size: 9px; font-weight: 850; letter-spacing: .14em; }
-    .paper-title { margin: 42px 0 14px; font: 39px/1.04 Georgia, serif; }
-    .paper-copy { color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .paper-title { margin: 38px 0 14px; font: clamp(30px, 3.2vw, 36px)/1.12 Georgia, serif; overflow-wrap: normal; hyphens: none; }
+    .paper-copy { color: var(--muted); font-size: 12px; line-height: 1.65; max-width: 100%; }
     .paper-rule { height: 6px; margin-top: 18px; border-radius: 5px; background: #e6ebe3; }
     .paper-rule.short { width: 62%; background: #c5d5c1; }
     .paper-circle { width: 52px; height: 52px; margin-top: 28px; border: 1px solid #c9d8c5; border-radius: 50%; }
@@ -189,8 +189,8 @@
       h1 { font-size: clamp(45px, 13vw, 62px); }
       .hero-copy { font-size: 16px; }
       .hero-visual { min-height: 315px; }
-      .paper { min-height: 280px; padding: 26px 23px; }
-      .paper-title { margin-top: 32px; font-size: 34px; }
+      .paper { width: min(300px, 82%); min-height: 300px; padding: 26px 25px; }
+      .paper-title { margin-top: 32px; font-size: 32px; }
       .benefits { grid-template-columns: 1fr; margin-bottom: 30px; }
       .benefit { padding: 16px 4px; }
       .benefit + .benefit { border-left: 0; border-top: 1px solid var(--line); }
