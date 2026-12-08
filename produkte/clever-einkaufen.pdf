@@ -30,7 +30,7 @@ stream
 0.660 0.730 0.650 rg 420 602 120 150 re f
 BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 790 Tm (GELD IM GRIFF) Tj ET
 BT /F1 8 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 771 Tm (DEIN ALLTAG. DEINE ORDNUNG.) Tj ET
-BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 678 Tm (ESSEN PLANEN · BEWUSST EINKAUFEN) Tj ET
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 678 Tm (ESSEN PLANEN - BEWUSST EINKAUFEN) Tj ET
 BT /F4 38 Tf 0.160 0.210 0.180 rg 1 0 0 1 42 586 Tm (Clever einkaufen) Tj ET
 0.660 0.730 0.650 rg 42 590 62 4 re f
 BT /F3 17 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 538 Tm (Weniger Sucherei. Mehr Plan beim Wocheneinkauf.) Tj ET
@@ -166,5 +166,5 @@ xref
 trailer
 << /Size 14 /Root 1 0 R /Info 13 0 R >>
 startxref
-7889
+8179
 %%EOF
