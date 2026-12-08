@@ -131,6 +131,24 @@
       transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
     .card:hover { transform: translateY(-4px); border-color: #bdcdb9; box-shadow: 0 14px 35px rgba(38,53,45,.07); }
+    .cover-preview {
+      width: 100%;
+      height: 245px;
+      margin: 0 0 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #e9eee5;
+    }
+    .cover-preview iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      pointer-events: none;
+    }
+    .cover-caption { margin: -8px 0 15px; color: var(--muted); font-size: 11px; }
+
     .category { align-self: flex-start; padding: 5px 9px; border-radius: 3px; background: var(--sage); color: var(--green); font-size: 10px; font-weight: 850; letter-spacing: .1em; }
     .card h3 { margin: 19px 0 8px; font-size: 29px; line-height: 1.12; }
     .card p { flex: 1; margin: 0 0 22px; color: var(--muted); font-size: 14px; line-height: 1.65; }
@@ -242,39 +260,39 @@
       <div class="grid">
         <article class="card">
           <span class="category">FINANZEN</span>
-          <h3>Geld im Griff</h3>
+          <div class="cover-preview"><iframe src="vorschau/geld-im-griff-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von Geld im Griff" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>Geld im Griff</h3>
           <p>Plane dein Budget, behalte Fixkosten und Ausgaben im Blick und setze dir realistische Sparziele.</p>
-          <div class="card-actions"><a class="btn" href="produkte/geld-im-griff.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/geld-im-griff.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/geld-im-griff.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/geld-im-griff-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
         <article class="card">
           <span class="category">ESSEN &amp; EINKAUFEN</span>
-          <h3>Clever einkaufen</h3>
+          <div class="cover-preview"><iframe src="vorschau/clever-einkaufen-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von Clever einkaufen" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>Clever einkaufen</h3>
           <p>Plane Mahlzeiten, schreibe Einkaufslisten und nutze deine Vorräte bewusster. So wird Einkaufen einfacher.</p>
-          <div class="card-actions"><a class="btn" href="produkte/clever-einkaufen.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/clever-einkaufen.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/clever-einkaufen.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/clever-einkaufen-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
         <article class="card">
           <span class="category">GEWOHNHEITEN</span>
-          <h3>The Life Reset</h3>
+          <div class="cover-preview"><iframe src="vorschau/life-reset-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von The Life Reset" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>The Life Reset</h3>
           <p>Finde mit kleinen Tagesaufgaben zurück zu mehr Klarheit, Struktur und hilfreichen Gewohnheiten.</p>
-          <div class="card-actions"><a class="btn" href="produkte/life-reset.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/life-reset.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/life-reset.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/life-reset-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
         <article class="card">
           <span class="category">ZUHAUSE</span>
-          <h3>Zuhause im Griff</h3>
+          <div class="cover-preview"><iframe src="vorschau/zuhause-im-griff-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von Zuhause im Griff" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>Zuhause im Griff</h3>
           <p>Organisiere Haushaltsaufgaben, Putzroutinen und Vorräte mit übersichtlichen Listen und Plänen.</p>
-          <div class="card-actions"><a class="btn" href="produkte/zuhause-im-griff.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/zuhause-im-griff.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/zuhause-im-griff.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/zuhause-im-griff-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
         <article class="card">
           <span class="category">REISEN</span>
-          <h3>Der Reiseplaner</h3>
+          <div class="cover-preview"><iframe src="vorschau/reiseplaner-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von Der Reiseplaner" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>Der Reiseplaner</h3>
           <p>Halte Reisebudget, Buchungen, Packliste und Tagesplanung an einem übersichtlichen Ort fest.</p>
-          <div class="card-actions"><a class="btn" href="produkte/reiseplaner.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/reiseplaner.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/reiseplaner.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/reiseplaner-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
         <article class="card">
           <span class="category">MINIMALISMUS</span>
-          <h3>Weniger ist mehr</h3>
+          <div class="cover-preview"><iframe src="vorschau/weniger-ist-mehr-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite von Weniger ist mehr" loading="lazy"></iframe></div><p class="cover-caption">Vorschau: ausschließlich die Titelseite</p><h3>Weniger ist mehr</h3>
           <p>Starte eine 30-Tage-Challenge für ein aufgeräumteres Zuhause und mehr Klarheit über das, was du brauchst.</p>
-          <div class="card-actions"><a class="btn" href="produkte/weniger-ist-mehr.pdf" download>PDF kostenlos laden</a><a class="text-link" href="produkte/weniger-ist-mehr.pdf">Ansehen</a></div>
+          <div class="card-actions"><a class="btn" href="produkte/weniger-ist-mehr.pdf" download>PDF kostenlos laden</a><a class="text-link" href="vorschau/weniger-ist-mehr-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
         </article>
       </div>
     </section>
@@ -282,10 +300,12 @@
     <section class="feature">
       <div class="feature-copy">
         <div class="eyebrow">Ein einfacher Einstieg</div>
+        <div class="cover-preview" style="max-width:260px;margin-top:22px"><iframe src="vorschau/5-tage-sparchallenge-cover.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Nur die Titelseite der 5-Tage-Sparchallenge" loading="lazy"></iframe></div>
+        <p class="cover-caption">Vorschau: ausschließlich die Titelseite</p>
         <h2>5 Tage für einen besseren Überblick über dein Geld.</h2>
         <p>Die Sparchallenge begleitet dich mit kurzen Reflexionsaufgaben durch deine Ausgaben und Wünsche. Ohne Druck und ohne unrealistische Versprechen – einfach ein guter Anfang.</p>
       </div>
-      <a class="btn" href="produkte/5-tage-sparchallenge.pdf" download>Challenge kostenlos laden</a>
+      <div class="card-actions"><a class="btn" href="produkte/5-tage-sparchallenge.pdf" download>Challenge kostenlos laden</a><a class="text-link" href="vorschau/5-tage-sparchallenge-cover.pdf" target="_blank" rel="noopener">Cover ansehen</a></div>
     </section>
 
     <section id="so-gehts">
@@ -299,6 +319,8 @@
         <article class="step"><div class="step-num">03</div><h3>In Ruhe ausfüllen</h3><p>Nutze die Seiten digital oder drucke sie aus – so, wie es für dich passt.</p></article>
       </div>
     </section>
+
+    <p class="note"><strong>Vorschau:</strong> Auf der Website wird ausschließlich die erste PDF-Seite (Cover) als Vorschau gezeigt. Die vollständigen kostenlosen Workbooks stehen weiterhin über die Download-Buttons bereit.</p>
 
     <p class="note"><strong>Gut zu wissen:</strong> Alle Downloads sind kostenlos. Es gibt keine Zahlung, kein Abo und keinen Newsletter-Zwang. Die Vorlagen dienen der allgemeinen Organisation und Information und ersetzen keine individuelle Fachberatung.</p>
 
