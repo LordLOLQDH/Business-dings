@@ -1,131 +1,170 @@
 %PDF-1.4
+%GELDGIF
 1 0 obj
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
-endobj
-4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
 5 0 obj
-<< /Length 2105 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1748 >>
 stream
-BT
-/F1 9 Tf
-48 800 Td
-/F1 8 Tf
-(GELD IM GRIFF  |  KOSTENLOSE VORLAGE) Tj
-0 -24 Td
-/F1 23 Tf
-(Der Reiseplaner) Tj
-0 -38 Td
-/F1 11 Tf
-(Reisebudget, Buchungen, Packliste und Tagesplan) Tj
-0 -28 Td
-/F1 9 Tf
-() Tj
-0 -8 Td
-/F1 9 Tf
-(Name: __________________________________   Datum: __________________) Tj
-0 -25 Td
-/F1 9 Tf
-() Tj
-0 -17 Td
-/F1 11 Tf
-(REISEDATEN) Tj
-0 -17 Td
-/F1 9 Tf
-(Reiseziel: ______________________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Reisezeitraum: __________________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Mitreisende: ____________________________________________) Tj
-0 -17 Td
-/F1 11 Tf
-(BUDGET) Tj
-0 -17 Td
-/F1 9 Tf
-(Anreise: ______ Unterkunft: ______ Verpflegung: ______) Tj
-0 -17 Td
-/F1 9 Tf
-(Aktivitaeten: ______ Transport: ______ Sonstiges: ______) Tj
-0 -17 Td
-/F1 9 Tf
-(Gesamtbudget: ______ Bereits bezahlt: ______ Rest: ______) Tj
-0 -17 Td
-/F1 11 Tf
-(BUCHUNGSUEBERSICHT) Tj
-0 -17 Td
-/F1 9 Tf
-(Anreise / Buchungsnummer: ________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Unterkunft / Adresse: ___________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Check-in / Check-out: ___________________________________) Tj
-0 -17 Td
-/F1 11 Tf
-(PACKLISTE) Tj
-0 -17 Td
-/F1 9 Tf
-(Dokumente / Geld: _______________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Kleidung: _______________________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Hygiene / Gesundheit: ___________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Technik / Ladegeraete: __________________________________) Tj
-0 -17 Td
-/F1 11 Tf
-(TAGESPLAN) Tj
-0 -17 Td
-/F1 9 Tf
-(Morgens: __________________ Mittags: ____________________) Tj
-0 -17 Td
-/F1 9 Tf
-(Abends: ___________________ Notizen: ____________________) Tj
-0 -17 Td
-/F1 9 Tf
-() Tj
-0 -17 Td
-/F1 9 Tf
-() Tj
-0 -17 Td
-/F1 9 Tf
-(NOTIZEN / NAECHSTE SCHRITTE) Tj
-0 -17 Td
-/F1 9 Tf
-(______________________________________________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(______________________________________________________________________) Tj
-0 -17 Td
-/F1 9 Tf
-(______________________________________________________________________) Tj
-0 -17 Td
-ET
+0.970 0.960 0.930 rg 0 0 595 842 re f
+0.300 0.400 0.330 rg 0 828 595 14 re f
+0.910 0.930 0.890 rg 390 602 150 180 re f
+0.660 0.730 0.650 rg 420 602 120 150 re f
+BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 790 Tm (GELD IM GRIFF) Tj ET
+BT /F1 8 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 771 Tm (DEIN ALLTAG. DEINE ORDNUNG.) Tj ET
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 678 Tm (REISEPLANUNG OHNE KOPFCHAOS) Tj ET
+BT /F4 38 Tf 0.160 0.210 0.180 rg 1 0 0 1 42 586 Tm (Der Reiseplaner) Tj ET
+0.660 0.730 0.650 rg 42 590 62 4 re f
+BT /F3 17 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 538 Tm (Von der ersten Idee bis zur entspannten Abreise.) Tj ET
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.8 w 42 329 511 148 re B
+BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 64 441 Tm (DEIN STARTPUNKT) Tj ET
+BT /F1 10 Tf 0.400 0.460 0.420 rg 1 0 0 1 64 411 Tm (Sammle die wichtigsten Informationen an einem Ort. So bleiben Budget,) Tj ET
+BT /F1 10 Tf 0.400 0.460 0.420 rg 1 0 0 1 64 392 Tm (Buchungen, Packliste und Tagesideen im Blick.) Tj ET
+BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 265 Tm (SO NUTZT DU DIESES WORKBOOK) Tj ET
+0.910 0.930 0.890 rg 42 210 511 34 re f
+BT /F2 10 Tf 0.160 0.210 0.180 rg 1 0 0 1 58 224 Tm (01  Nimm dir ein paar ruhige Minuten.) Tj ET
+0.910 0.930 0.890 rg 42 162 511 34 re f
+BT /F2 10 Tf 0.160 0.210 0.180 rg 1 0 0 1 58 176 Tm (02  Fuell nur aus, was gerade hilfreich ist.) Tj ET
+0.910 0.930 0.890 rg 42 114 511 34 re f
+BT /F2 10 Tf 0.160 0.210 0.180 rg 1 0 0 1 58 128 Tm (03  Komm regelmaessig zurueck und passe an.) Tj ET
+0.860 0.890 0.850 RG 1 w 42 47 m 553 47 l S
+BT /F1 7 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 27 Tm (\(c\) 2026 GELD IM GRIFF | Alle Rechte vorbehalten.) Tj ET
+BT /F2 8 Tf 0.300 0.400 0.330 rg 1 0 0 1 500 26 Tm (01 / 03) Tj ET
 endstream
 endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2026 >>
+stream
+0.970 0.960 0.930 rg 0 0 595 842 re f
+0.300 0.400 0.330 rg 0 830 595 12 re f
+BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 798 Tm (GELD IM GRIFF) Tj ET
+BT /F1 8 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 780 Tm (ARBEITSBLATT) Tj ET
+0.860 0.890 0.850 RG 0.8 w 42 47 m 553 47 l S
+BT /F1 7 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 27 Tm (\(c\) 2026 GELD IM GRIFF | Alle Rechte vorbehalten.) Tj ET
+BT /F2 8 Tf 0.300 0.400 0.330 rg 1 0 0 1 514 26 Tm (2 / 3) Tj ET
+BT /F4 28 Tf 0.160 0.210 0.180 rg 1 0 0 1 42 711 Tm (Dein Plan) Tj ET
+BT /F1 10 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 689 Tm (Trag ein, was fuer dich wichtig ist. Freie Felder sind zum Ausfuellen gedacht.) Tj ET
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 586 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 629 Tm (REISEZIEL / REISEZEITRAUM) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 599 m 535 599 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 516 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 559 Tm (ANREISE UND BUCHUNGSNUMMER) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 529 m 535 529 l S
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 446 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 489 Tm (UNTERKUNFT / ADRESSE) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 459 m 535 459 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 376 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 419 Tm (GESAMTBUDGET UND PUFFER) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 389 m 535 389 l S
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 306 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 349 Tm (WICHTIGE DOKUMENTE / FRISTEN) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 319 m 535 319 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 236 511 62 re B
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 56 279 Tm (NOTFALLKONTAKT / WICHTIGE HINWEISE) Tj ET
+0.860 0.890 0.850 RG 0.8 w 56 249 m 535 249 l S
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 147 Tm (MEIN GEDANKE DAZU) Tj ET
+0.860 0.890 0.850 RG 1 w 42 109 m 553 109 l S
+0.860 0.890 0.850 RG 1 w 42 77 m 553 77 l S
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2860 >>
+stream
+0.970 0.960 0.930 rg 0 0 595 842 re f
+0.300 0.400 0.330 rg 0 830 595 12 re f
+BT /F2 10 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 798 Tm (GELD IM GRIFF) Tj ET
+BT /F1 8 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 780 Tm (TRACKER UND RUECKBLICK) Tj ET
+0.860 0.890 0.850 RG 0.8 w 42 47 m 553 47 l S
+BT /F1 7 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 27 Tm (\(c\) 2026 GELD IM GRIFF | Alle Rechte vorbehalten.) Tj ET
+BT /F2 8 Tf 0.300 0.400 0.330 rg 1 0 0 1 514 26 Tm (3 / 3) Tj ET
+BT /F4 28 Tf 0.160 0.210 0.180 rg 1 0 0 1 42 711 Tm (Dranbleiben) Tj ET
+BT /F1 10 Tf 0.400 0.460 0.420 rg 1 0 0 1 42 689 Tm (Kleine Schritte zaehlen. Nutze die Tabelle fuer deine Notizen und deinen Fortschritt.) Tj ET
+0.300 0.400 0.330 rg 42 616 511 36 re f
+BT /F2 8 Tf 1.000 1.000 0.980 rg 1 0 0 1 51 632 Tm (TAG / DATUM) Tj ET
+BT /F2 8 Tf 1.000 1.000 0.980 rg 1 0 0 1 179 632 Tm (PLAN / AKTIVITAET) Tj ET
+BT /F2 8 Tf 1.000 1.000 0.980 rg 1 0 0 1 334 632 Tm (ADRESSE / BUCHUNG) Tj ET
+BT /F2 8 Tf 1.000 1.000 0.980 rg 1 0 0 1 439 632 Tm (NOTIZ) Tj ET
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 568 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 616 m 170 568 l S
+0.860 0.890 0.850 RG 0.6 w 325 616 m 325 568 l S
+0.860 0.890 0.850 RG 0.6 w 430 616 m 430 568 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 520 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 568 m 170 520 l S
+0.860 0.890 0.850 RG 0.6 w 325 568 m 325 520 l S
+0.860 0.890 0.850 RG 0.6 w 430 568 m 430 520 l S
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 472 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 520 m 170 472 l S
+0.860 0.890 0.850 RG 0.6 w 325 520 m 325 472 l S
+0.860 0.890 0.850 RG 0.6 w 430 520 m 430 472 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 424 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 472 m 170 424 l S
+0.860 0.890 0.850 RG 0.6 w 325 472 m 325 424 l S
+0.860 0.890 0.850 RG 0.6 w 430 472 m 430 424 l S
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 376 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 424 m 170 376 l S
+0.860 0.890 0.850 RG 0.6 w 325 424 m 325 376 l S
+0.860 0.890 0.850 RG 0.6 w 430 424 m 430 376 l S
+1.000 1.000 0.980 rg 0.860 0.890 0.850 RG 0.6 w 42 328 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 376 m 170 328 l S
+0.860 0.890 0.850 RG 0.6 w 325 376 m 325 328 l S
+0.860 0.890 0.850 RG 0.6 w 430 376 m 430 328 l S
+0.910 0.930 0.890 rg 0.860 0.890 0.850 RG 0.6 w 42 280 511 48 re B
+0.860 0.890 0.850 RG 0.6 w 170 328 m 170 280 l S
+0.860 0.890 0.850 RG 0.6 w 325 328 m 325 280 l S
+0.860 0.890 0.850 RG 0.6 w 430 328 m 430 280 l S
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 239 Tm (WAS HAT GUT FUNKTIONIERT?) Tj ET
+0.860 0.890 0.850 RG 1 w 42 207 m 553 207 l S
+0.860 0.890 0.850 RG 1 w 42 175 m 553 175 l S
+BT /F2 9 Tf 0.300 0.400 0.330 rg 1 0 0 1 42 133 Tm (MEIN NAECHSTER KLEINER SCHRITT) Tj ET
+0.860 0.890 0.850 RG 1 w 42 101 m 553 101 l S
+0.860 0.890 0.850 RG 1 w 42 69 m 553 69 l S
+endstream
+endobj
+13 0 obj
+<< /Title (Der Reiseplaner - GELD IM GRIFF) /Author (GELD IM GRIFF) /Subject (Workbook und Arbeitsblaetter) /Creator (GELD IM GRIFF) /Copyright ((c) 2026 GELD IM GRIFF - Alle Rechte vorbehalten) >>
+endobj
 xref
-0 6
+0 14
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000000311 00000 n 
+0000000018 00000 n 
+0000000067 00000 n 
+0000000137 00000 n 
+0000000207 00000 n 
+0000000282 00000 n 
+0000000354 00000 n 
+0000000425 00000 n 
+0000000581 00000 n 
+0000002380 00000 n 
+0000002537 00000 n 
+0000004615 00000 n 
+0000004773 00000 n 
+0000007685 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 14 /Root 1 0 R /Info 13 0 R >>
 startxref
-2468
+7899
 %%EOF
