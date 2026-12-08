@@ -18,3 +18,13 @@ Eine statische, deutschsprachige Website mit sechs kostenlosen Workbooks und ein
 
 ## Aktueller Stand
 Alle Downloads sind kostenlos. Diese Version hat keine Zahlungsabwicklung, Newsletter-Anmeldung oder Analyse-Tracker. Die Workbooks dienen der allgemeinen Selbstorganisation und Information und ersetzen keine individuelle Fachberatung.
+
+
+## GELD IM GRIFF – Shop-Grundlage
+
+- Die PDFs enthalten jeweils bereits eine gestaltete Titelseite mit Kurzbeschreibung.
+- Unter `vorschau/` liegen separate Ein-Seiten-PDFs. Diese sind ausschließlich für die Cover-Vorschau gedacht und enthalten genau Seite 1.
+- Die vollständigen PDFs bleiben die eigentlichen Downloads; für spätere kostenpflichtige Produkte werden Dateien in den privaten Supabase-Bucket `gig-shop-files` verschoben.
+- Shop-Daten liegen isoliert in den Tabellen `gig_shop_products`, `gig_shop_orders`, `gig_shop_download_tokens` und `gig_shop_email_events` im Supabase-Projekt `KDS-AI-v1`.
+- Die öffentliche Katalogfunktion liegt in `supabase/functions/gig-shop-catalog/index.ts`.
+- Secrets wie Resend-API-Key, Absenderadresse und spätere Stripe-Schlüssel gehören ausschließlich in Supabase Edge Function Secrets – niemals in GitHub oder Frontend-Code.
