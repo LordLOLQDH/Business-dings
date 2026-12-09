@@ -227,6 +227,19 @@ def ruled_table(labels, rows=4, col_widths=None):
     ]))
     return t
 
+def prompt_table(labels):
+    data = [[Paragraph("<b>Deine Notizen</b>", styles["CellDE"]), ""]]
+    for label in labels:
+        data.append([Paragraph(label, styles["CellDE"]), ""])
+    t = Table(data, colWidths=[57*mm, W-42*mm-57*mm], rowHeights=[9*mm]+[12*mm]*len(labels))
+    t.setStyle(TableStyle([
+        ("BACKGROUND",(0,0),(-1,0),SAGE),("GRID",(0,0),(-1,-1),0.5,LINE),
+        ("VALIGN",(0,0),(-1,-1),"MIDDLE"),("LEFTPADDING",(0,0),(-1,-1),7),
+        ("RIGHTPADDING",(0,0),(-1,-1),7),("TOPPADDING",(0,0),(-1,-1),5),
+        ("BOTTOMPADDING",(0,0),(-1,-1),5)
+    ]))
+    return t
+
 def make_pdf(item):
     path = PRODUCTS / item["file"]
     doc = BaseDocTemplate(str(path), pagesize=A4, rightMargin=21*mm, leftMargin=21*mm, topMargin=24*mm, bottomMargin=22*mm, title=item["title"], author="GELD IM GRIFF")
