@@ -343,7 +343,7 @@
         if (title) title.textContent = product.title;
         if (description) description.textContent = product.short_description || product.description;
         if (preview && product.first_page_preview_path) {
-          preview.src = product.first_page_preview_path.replace(/-cover\\.pdf$/i, "-cover.png");
+          preview.src = product.first_page_preview_path.replace(/-cover\.pdf$/i, "-cover.png");
           preview.alt = "Cover von " + product.title;
         }
         card.dataset.catalogUpdated = "true";
@@ -370,7 +370,7 @@
             const preview = feature.querySelector(".cover-preview img");
             if (description) description.textContent = featuredProduct.short_description || featuredProduct.description;
             if (preview && featuredProduct.first_page_preview_path) {
-              preview.src = featuredProduct.first_page_preview_path.replace(/-cover\\.pdf$/i, "-cover.png");
+              preview.src = featuredProduct.first_page_preview_path.replace(/-cover\.pdf$/i, "-cover.png");
               preview.alt = "Cover von " + featuredProduct.title;
             }
             feature.dataset.catalogUpdated = "true";
