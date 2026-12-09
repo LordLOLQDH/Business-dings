@@ -235,7 +235,7 @@ def prompt_table(labels):
     data = [[Paragraph("<b>Deine Notizen</b>", styles["CellDE"]), ""]]
     for label in labels:
         data.append([Paragraph(label, styles["CellDE"]), ""])
-    t = Table(data, colWidths=[57*mm, W-42*mm-57*mm], rowHeights=[9*mm]+[12*mm]*len(labels))
+    t = Table(data, colWidths=[57*mm, W-42*mm-57*mm], rowHeights=[9*mm]+[14*mm]*len(labels))
     t.setStyle(TableStyle([
         ("BACKGROUND",(0,0),(-1,0),SAGE),("GRID",(0,0),(-1,-1),0.5,LINE),
         ("VALIGN",(0,0),(-1,-1),"MIDDLE"),("LEFTPADDING",(0,0),(-1,-1),7),
@@ -265,10 +265,7 @@ def make_pdf(item):
     for tag, title, intro, labels in item["pages"]:
         story.append(PageBreak())
         story += section_title(tag, title, intro)
-        if len(labels) >= 6:
-            story.append(ruled_table(["Aufgabe / Bereich", "Meine Notizen"], rows=6, col_widths=[65*mm, W-42*mm-65*mm]))
-        else:
-            story.append(ruled_table(labels[:3] if len(labels)>3 else labels, rows=4))
+        story.append(prompt_table(labels))
         story.append(Spacer(1, 9*mm))
         story.append(Paragraph("MEINE NOTIZEN", styles["HeadDE"]))
         story.append(ruled_table(["Gedanken, Ideen und nächste Schritte"], rows=4))
