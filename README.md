@@ -22,8 +22,8 @@ Alle Downloads sind kostenlos. Diese Version hat keine Zahlungsabwicklung, Newsl
 
 ## GELD IM GRIFF – Shop-Grundlage
 
-- Die PDFs enthalten jeweils bereits eine gestaltete Titelseite mit Kurzbeschreibung.
-- Unter `vorschau/` liegen separate Ein-Seiten-PDFs. Diese sind ausschließlich für die Cover-Vorschau gedacht und enthalten genau Seite 1.
+- `scripts/generate_workbooks.py` erzeugt beim GitHub-Pages-Build sieben vollständige, gestaltete Workbooks (jeweils Cover, Anleitung, Arbeitsseiten und Abschlussseite) sowie separate Cover-Vorschauen.
+- Die PDFs verwenden eingebettete DejaVu-Schriften mit vollständiger deutscher Zeichensatz-Unterstützung (ä, ö, ü, ß). Die Vorschau-PDFs enthalten ausschließlich die erste Seite.
 - Die vollständigen PDFs bleiben die eigentlichen Downloads; für spätere kostenpflichtige Produkte werden Dateien in den privaten Supabase-Bucket `gig-shop-files` verschoben.
 - Shop-Daten liegen isoliert in den Tabellen `gig_shop_products`, `gig_shop_orders`, `gig_shop_download_tokens` und `gig_shop_email_events` im Supabase-Projekt `KDS-AI-v1`.
 - Die öffentliche Katalogfunktion liegt in `supabase/functions/gig-shop-catalog/index.ts`.
