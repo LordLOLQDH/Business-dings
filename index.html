@@ -133,7 +133,9 @@
     .card:hover { transform: translateY(-4px); border-color: #bdcdb9; box-shadow: 0 14px 35px rgba(38,53,45,.07); }
     .cover-preview {
       width: 100%;
-      height: 245px;
+      aspect-ratio: 0.707;
+      height: auto;
+      max-height: 430px;
       margin: 0 0 18px;
       overflow: hidden;
       border: 1px solid var(--line);
@@ -196,6 +198,7 @@
       h1 { font-size: clamp(45px, 13vw, 62px); }
       .hero-copy { font-size: 16px; }
       .hero-visual { min-height: 315px; }
+      .cover-preview { max-height: 500px; }
       .paper { width: min(300px, 82%); min-height: 300px; padding: 26px 25px; }
       .paper-title { margin-top: 32px; font-size: 32px; }
       .benefits { grid-template-columns: 1fr; margin-bottom: 30px; }
