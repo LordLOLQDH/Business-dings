@@ -184,12 +184,6 @@ def draw_cover(c, item):
     c.drawRightString(W-31*mm, 44*mm, "GELD IM GRIFF")
     c.restoreState()
 
-class CoverFlowable:
-    def __init__(self, item): self.item = item
-    def wrap(self, aw, ah): return (aw, ah)
-    def drawOn(self, canv, x, y, _sW=0):
-        canv.saveState(); canv.translate(x, y); draw_cover(canv, self.item); canv.restoreState()
-
 def header_footer(c, doc):
     if doc.page == 1: return
     c.saveState()
@@ -244,8 +238,12 @@ def make_pdf(item):
     path = PRODUCTS / item["file"]
     doc = BaseDocTemplate(str(path), pagesize=A4, rightMargin=21*mm, leftMargin=21*mm, topMargin=24*mm, bottomMargin=22*mm, title=item["title"], author="GELD IM GRIFF")
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="normal")
-    doc.addPageTemplates([PageTemplate(id="pages", frames=frame, onPage=header_footer)])
-    story = [CoverFlowable(item), PageBreak()]
+    cover_frame = Frame(0, 0, W, H, id="cover")
+    doc.addPageTemplates([
+        PageTemplate(id="cover", frames=cover_frame, onPage=lambda c, d: draw_cover(c, item)),
+        PageTemplate(id="pages", frames=frame, onPage=header_footer)
+    ])
+    story = [Spacer(1, 1), NextPageTemplate("pages"), PageBreak()]
     story += section_title("DEIN WORKBOOK", "So nutzt du diese Seiten", item["description"])
     story.append(Paragraph("Du kannst die Seiten digital ausfüllen oder ausdrucken. Starte dort, wo es für dich gerade am sinnvollsten ist. Kleine, realistische Schritte sind besser als ein Plan, der dich unter Druck setzt.", styles["BodyDE"]))
     story.append(Paragraph("DAS IST ENTHALTEN", styles["HeadDE"]))
