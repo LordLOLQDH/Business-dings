@@ -161,12 +161,22 @@ def draw_cover(c, item):
     if len(title) > 24:
         c.setFont("DV-Serif-Bold", 25)
     c.drawString(31*mm, H-111*mm, title)
-    c.setFillColor(GREEN); c.setFont("DV-Serif", 18)
-    lines = item["promise"].split(". ")
+    c.setFillColor(GREEN); c.setFont("DV-Serif", 16)
+    max_width = W-62*mm
+    lines = []
+    for sentence in item["promise"].split(". "):
+        current = ""
+        for word in sentence.split():
+            candidate = (current + " " + word).strip()
+            if pdfmetrics.stringWidth(candidate, "DV-Serif", 16) > max_width and current:
+                lines.append(current); current = word
+            else:
+                current = candidate
+        if current: lines.append(current.rstrip("."))
     y = H-130*mm
     for line in lines:
-        c.drawString(31*mm, y, line.strip().rstrip("."))
-        y -= 10*mm
+        c.drawString(31*mm, y, line)
+        y -= 9*mm
     c.setFillColor(MUTED); c.setFont("DV", 10)
     words = item["subtitle"].split()
     line = ""; yy = y-8*mm
