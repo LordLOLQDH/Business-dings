@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -26,6 +26,15 @@ jobs:
           python -m pip install --upgrade pip reportlab
       - name: Generate complete Unicode workbooks and cover previews
         run: python scripts/generate_workbooks.py
+      - name: Commit generated PDFs and matching cover previews
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add produkte/*.pdf vorschau/*-cover.pdf vorschau/*-cover.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Update generated workbooks and matching cover previews"
+            git push
+          fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
