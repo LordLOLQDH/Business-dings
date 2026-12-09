@@ -1,4 +1,5 @@
 from pathlib import Path
+import subprocess
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT
 from reportlab.lib.pagesizes import A4
@@ -280,6 +281,8 @@ def make_pdf(item):
     preview = PREVIEWS / (item["slug"] + "-cover.pdf")
     c = canvas.Canvas(str(preview), pagesize=A4, pageCompression=1)
     draw_cover(c, item); c.showPage(); c.save()
+    png_prefix = PREVIEWS / (item["slug"] + "-cover")
+    subprocess.run(["pdftoppm", "-f", "1", "-singlefile", "-png", "-r", "120", str(preview), str(png_prefix)], check=True)
 
 for product in PRODUCTS_DATA:
     make_pdf(product)
