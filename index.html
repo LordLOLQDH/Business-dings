@@ -357,7 +357,8 @@
 
       const dialog = document.getElementById("download-dialog");
       const form = document.getElementById("download-request-form");
-      const emailInput = document.getElementById("download-email");\n      const emailConsent = document.getElementById("download-email-consent");
+      const emailInput = document.getElementById("download-email");
+      const emailConsent = document.getElementById("download-email-consent");
       const submitButton = document.getElementById("download-submit");
       const errorBox = dialog.querySelector("[data-download-error]");
       let selectedSlug = "";
@@ -369,7 +370,8 @@
           event.preventDefault();
           selectedSlug = link.dataset.secureDownload;
           errorBox.textContent = "";
-          emailInput.value = "";\n          emailConsent.checked = false;
+          emailInput.value = "";
+          emailConsent.checked = false;
           dialog.showModal();
         });
       });
