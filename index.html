@@ -227,7 +227,7 @@
     .download-dialog h2 { margin: 0 0 8px; font-size: 30px; }
     .download-dialog p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
     .download-dialog label { display: block; margin: 16px 0 6px; font-size: 13px; font-weight: 750; }
-    .download-dialog input { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); font: inherit; }
+    .download-dialog input[type="email"] { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); font: inherit; }\n    .download-dialog .consent-label { display: flex; align-items: flex-start; gap: 10px; font-size: 12px; font-weight: 500; line-height: 1.5; }\n    .download-dialog .consent-label input { width: 17px; min-height: 17px; flex: 0 0 17px; margin: 2px 0 0; }
     .download-dialog .dialog-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
     .download-dialog .btn { cursor: pointer; font: inherit; }
     .download-dialog .btn.secondary { background: transparent; color: var(--green); }
@@ -331,7 +331,7 @@
     <section id="so-gehts">
       <div class="section-head">
         <div><div class="eyebrow">Einfach und unkompliziert</div><h2>In drei Schritten startklar.</h2></div>
-        <p>Du brauchst keine besondere App und musst dich nirgendwo anmelden. Die Vorlagen sind als PDF sofort verfügbar.</p>
+        <p>Du brauchst keine besondere App und musst dich nirgendwo anmelden. Für jedes Workbook wird ein persönlicher Einmal-Link erstellt.</p>
       </div>
       <div class="steps">
         <article class="step"><div class="step-num">01</div><h3>Thema auswählen</h3><p>Such dir den Planer aus, der zu deiner aktuellen Situation passt.</p></article>
@@ -340,15 +340,34 @@
       </div>
     </section>
 
-    <p class="note"><strong>Vorschau:</strong> Auf der Website wird ausschließlich die erste PDF-Seite (Cover) als Vorschau gezeigt. Die vollständigen kostenlosen Workbooks stehen weiterhin über die Download-Buttons bereit.</p>
+    <p class="note"><strong>Vorschau:</strong> Auf der Website wird ausschließlich die erste PDF-Seite (Cover) gezeigt. Die vollständigen Workbooks liegen geschützt im privaten Speicher und werden über persönliche Einmal-Links bereitgestellt.</p>
 
-    <p class="note"><strong>Gut zu wissen:</strong> Alle Downloads sind kostenlos. Es gibt keine Zahlung, kein Abo und keinen Newsletter-Zwang. Die Vorlagen dienen der allgemeinen Organisation und Information und ersetzen keine individuelle Fachberatung.</p>
+    <p class="note"><strong>Gut zu wissen:</strong> Alle Downloads sind kostenlos. Es gibt keine Zahlung, kein Abo und keinen Newsletter. Die optionale E-Mail-Adresse wird nur mit deiner ausdrücklichen Zustimmung zur Zuordnung der Anfrage gespeichert; es wird keine E-Mail versendet. Der Einmal-Link ist 30 Minuten gültig und nach dem ersten Download verbraucht.</p>
 
     <footer>
       <div>© 2026 GELD IM GRIFF · Alle Rechte vorbehalten.<br><a href="rechtliches.html">Impressum, Datenschutz &amp; Nutzungsrechte</a> · Kontakt: [DEINE E-MAIL EINTRAGEN]</div>
       <p>Die Vorlagen sind für die private Nutzung bestimmt. Keine Weitergabe, Veröffentlichung, Bearbeitung oder kommerzielle Nutzung ohne vorherige Zustimmung des Rechteinhabers. Betreiberangaben und Datenschutzhinweise müssen vor öffentlicher Nutzung vollständig ergänzt und geprüft werden.</p>
     </footer>
   </div>
+
+
+  <dialog class="download-dialog" id="download-dialog" aria-labelledby="download-dialog-title">
+    <form id="download-request-form" method="dialog">
+      <h2 id="download-dialog-title">Dein persönlicher Download</h2>
+      <p>Wir erstellen einen einmalig verwendbaren Link für dein ausgewähltes Workbook. Der Download startet direkt danach.</p>
+      <label for="download-email">E-Mail-Adresse (optional)</label>
+      <input id="download-email" name="email" type="email" autocomplete="email" placeholder="name@beispiel.de">
+      <label class="consent-label" for="download-email-consent">
+        <input id="download-email-consent" name="email_consent" type="checkbox">
+        Ich bin einverstanden, dass meine E-Mail-Adresse gespeichert wird, damit meine Download-Anfrage zugeordnet werden kann. Sie wird nicht für Werbung oder Newsletter verwendet.
+      </label>
+      <div class="dialog-actions">
+        <button class="btn" id="download-submit" type="submit">Einmal-Link erstellen</button>
+        <button class="btn secondary" id="download-cancel" type="button">Abbrechen</button>
+      </div>
+      <p data-download-error role="alert" aria-live="polite"></p>
+    </form>
+  </dialog>
 
   <script>
     (() => {
