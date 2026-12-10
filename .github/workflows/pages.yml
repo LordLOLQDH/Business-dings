@@ -26,13 +26,16 @@ jobs:
           python -m pip install --upgrade pip reportlab
       - name: Generate complete Unicode workbooks and cover previews
         run: python scripts/generate_workbooks.py
-      - name: Commit generated PDFs and matching cover previews
+      - name: Keep full workbooks out of the public Pages artifact
+        run: rm -f produkte/*.pdf
+      - name: Commit private-workbook removals and matching cover previews
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add produkte/*.pdf vorschau/*-cover.pdf vorschau/*-cover.png
+          git add -u -- produkte
+          git add vorschau/*-cover.pdf vorschau/*-cover.png
           if ! git diff --cached --quiet; then
-            git commit -m "Update generated workbooks and matching cover previews"
+            git commit -m "Keep full workbooks private; update cover previews"
             git push
           fi
       - name: Configure Pages
