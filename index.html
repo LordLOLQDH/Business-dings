@@ -213,7 +213,26 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
-  </style>
+  
+    dialog.download-dialog {
+      width: min(440px, calc(100% - 32px));
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--ink);
+      background: var(--paper);
+      box-shadow: 0 24px 80px rgba(20,35,25,.22);
+    }
+    dialog.download-dialog::backdrop { background: rgba(25,38,30,.48); }
+    .download-dialog h2 { margin: 0 0 8px; font-size: 30px; }
+    .download-dialog p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+    .download-dialog label { display: block; margin: 16px 0 6px; font-size: 13px; font-weight: 750; }
+    .download-dialog input { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); font: inherit; }
+    .download-dialog .dialog-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+    .download-dialog .btn { cursor: pointer; font: inherit; }
+    .download-dialog .btn.secondary { background: transparent; color: var(--green); }
+    .download-dialog [data-download-error] { min-height: 20px; margin-top: 12px; color: #a33b32; font-size: 13px; }
+</style>
 </head>
 <body>
   <div class="wrap">
@@ -334,37 +353,52 @@
   <script>
     (() => {
       const CATALOG_URL = "https://eopvkwhcgznvubesaszv.supabase.co/functions/v1/gig-shop-catalog";
-      const DOWNLOAD_URL = "https://eopvkwhcgznvubesaszv.supabase.co/functions/v1/gig-shop-download";
+      const REQUEST_URL = "https://eopvkwhcgznvubesaszv.supabase.co/functions/v1/gig-shop-request-download";
+
+      const dialog = document.getElementById("download-dialog");
+      const form = document.getElementById("download-request-form");
+      const emailInput = document.getElementById("download-email");
+      const submitButton = document.getElementById("download-submit");
+      const errorBox = dialog.querySelector("[data-download-error]");
+      let selectedSlug = "";
 
       document.querySelectorAll("[data-secure-download]").forEach((link) => {
-        link.addEventListener("click", async (event) => {
+        link.removeAttribute("download");
+        link.href = "#";
+        link.addEventListener("click", (event) => {
           event.preventDefault();
-          const originalText = link.textContent;
-          link.textContent = "Download wird vorbereitet …";
-          link.setAttribute("aria-busy", "true");
-          try {
-            const response = await fetch(DOWNLOAD_URL + "?slug=" + encodeURIComponent(link.dataset.secureDownload), {
-              headers: { "Accept": "application/json" },
-              cache: "no-store"
-            });
-            if (response.ok) {
-              const result = await response.json();
-              if (result.url) {
-                window.location.assign(result.url);
-                return;
-              }
-            }
-            // Until the private PDF has been uploaded, keep the existing public download working.
-            window.location.assign(link.href);
-          } catch (error) {
-            console.warn("Sicherer Download derzeit nicht erreichbar; nutze bisherigen Download.", error);
-            window.location.assign(link.href);
-          } finally {
-            link.textContent = originalText;
-            link.removeAttribute("aria-busy");
-          }
+          selectedSlug = link.dataset.secureDownload;
+          errorBox.textContent = "";
+          emailInput.value = "";
+          dialog.showModal();
         });
       });
+
+      document.getElementById("download-cancel").addEventListener("click", () => dialog.close());
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!selectedSlug) return;
+        submitButton.disabled = true;
+        submitButton.textContent = "Einmal-Link wird erstellt …";
+        errorBox.textContent = "";
+        try {
+          const response = await fetch(REQUEST_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ slug: selectedSlug, email: emailInput.value.trim() || null }),
+            cache: "no-store"
+          });
+          const result = await response.json();
+          if (!response.ok || !result.url) throw new Error(result.error || "Einmal-Link konnte nicht erstellt werden.");
+          window.location.assign(result.url);
+        } catch (error) {
+          errorBox.textContent = error.message || "Bitte versuche es später erneut.";
+        } finally {
+          submitButton.disabled = false;
+          submitButton.textContent = "Einmal-Link erstellen";
+        }
+      });
+
       const applyProduct = (card, product) => {
         const category = card.querySelector(".category");
         const title = card.querySelector("h3");
