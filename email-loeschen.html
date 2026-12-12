@@ -87,7 +87,9 @@
           latestReference=result.reference||"";
           if(!latestReference)throw new Error("Die Anfrage wurde gespeichert, aber es konnte keine Vorgangsnummer ausgegeben werden. Bitte wende dich an den Kontakt im Impressum.");
           refCode.textContent=latestReference;refBox.style.display="block";
-          const deletionDate=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;\n          document.getElementById("deletion-date").textContent=deletionDate?"Voraussichtlicher Löschtermin: "+deletionDate.toLocaleDateString("de-DE"):"Automatische Löschung nach 30 Tagen vorgemerkt.";\n          requestStatus.textContent="Deine Anfrage ist eingegangen. Die automatische Löschung ist vorgemerkt.";
+          const deletionDate=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;
+          document.getElementById("deletion-date").textContent=deletionDate?"Voraussichtlicher Löschtermin: "+deletionDate.toLocaleDateString("de-DE"):"Automatische Löschung nach 30 Tagen vorgemerkt.";
+          requestStatus.textContent="Deine Anfrage ist eingegangen. Die automatische Löschung ist vorgemerkt.";
           requestForm.reset();
         }catch(error){requestStatus.textContent=error.message||"Bitte versuche es später erneut."}
         finally{requestButton.disabled=false;requestButton.textContent="Löschung beantragen"}
@@ -114,7 +116,8 @@
           if(!response.ok)throw new Error(result.error||"Der Status konnte nicht abgefragt werden.");
           const date=new Date(result.created_at);
           const processed=result.processed_at?new Date(result.processed_at):null;
-          const due=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;\n          lookupStatus.textContent=result.status_text+" · Anfrage vom "+date.toLocaleDateString("de-DE")+(due&&result.status==="pending"?" · Löschtermin ab "+due.toLocaleDateString("de-DE"):"")+(processed?" · Bearbeitet am "+processed.toLocaleDateString("de-DE"):"");
+          const due=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;
+          lookupStatus.textContent=result.status_text+" · Anfrage vom "+date.toLocaleDateString("de-DE")+(due&&result.status==="pending"?" · Löschtermin ab "+due.toLocaleDateString("de-DE"):"")+(processed?" · Bearbeitet am "+processed.toLocaleDateString("de-DE"):"");
         }catch(error){lookupStatus.textContent=error.message||"Bitte versuche es später erneut."}
         finally{statusButton.disabled=false;statusButton.textContent="Status abfragen"}
       });
