@@ -34,7 +34,7 @@
   <main>
     <div class="eyebrow">GELD IM GRIFF · DATENSCHUTZ</div>
     <h1>E-Mail-Adresse löschen lassen.</h1>
-    <p>Wenn du beim Anfordern eines Workbooks deine E-Mail-Adresse angegeben und der Speicherung zugestimmt hast, kannst du hier die Löschung beantragen. Sie wird automatisch 30 Tage nach Eingang der Anfrage aus den gespeicherten Download-Daten entfernt.</p>
+    <p>Wenn du beim Anfordern eines Workbooks deine E-Mail-Adresse angegeben und der Speicherung zugestimmt hast, kannst du hier die Löschung beantragen. Nach dem Antrag erhältst du eine persönliche Vorgangsnummer. Sobald du den Status damit zum ersten Mal abfragst, wird deine gespeicherte E-Mail-Adresse sofort gelöscht.</p>
     <form id="deletion-form">
       <label for="email">Gespeicherte E-Mail-Adresse</label>
       <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="name@beispiel.de">
@@ -45,22 +45,22 @@
         <strong>Deine persönliche Vorgangsnummer – bitte sicher aufbewahren</strong>
         <code id="reference-code" class="refcode"></code>
         <button id="copy-reference" class="secondary" type="button">Vorgangsnummer kopieren</button>
-        <p>Mit dieser Nummer kannst du unten jederzeit den Status abrufen. Sie wird nur einmal angezeigt. Teile sie nicht mit anderen.</p><p id="deletion-date" style="margin:10px 0 0;color:var(--green);font-weight:700"></p>
+        <p>Gib diese Nummer unten ein und frage den Status ab. Bei der ersten gültigen Abfrage wird die E-Mail-Adresse sofort gelöscht. Die Nummer wird nur einmal angezeigt. Teile sie nicht mit anderen.</p><p id="deletion-date" style="margin:10px 0 0;color:var(--green);font-weight:700"></p>
       </div>
     </form>
 
     <section class="panel" id="status-lookup">
       <h2>Löschstatus abfragen</h2>
-      <p>Gib deine persönliche Vorgangsnummer ein. Aus Datenschutzgründen wird hier keine E-Mail-Adresse angezeigt.</p>
+      <p>Gib deine persönliche Vorgangsnummer ein. Die erste erfolgreiche Statusabfrage löst die sofortige Löschung deiner gespeicherten E-Mail-Adresse aus. Aus Datenschutzgründen wird hier keine E-Mail-Adresse angezeigt.</p>
       <form id="status-form">
         <label for="reference-input">Vorgangsnummer</label>
         <input id="reference-input" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="60" placeholder="Persönliche Vorgangsnummer">
-        <button id="check-status" type="submit">Status abfragen</button>
+        <button id="check-status" type="submit">Prüfen &amp; löschen</button>
         <div id="lookup-status" class="status" role="status" aria-live="polite"></div>
       </form>
     </section>
 
-    <div class="notice"><strong>Automatische Löschung:</strong> 30 Tage nach Eingang der Anfrage entfernt das System die gespeicherte E-Mail-Adresse aus den Download-Anfragen. Die Verarbeitung läuft täglich automatisch. Es wird keine E-Mail versendet. Gesetzliche Aufbewahrungspflichten für getrennte Vertrags- oder Zahlungsdaten bleiben unberührt.</div>
+    <div class="notice"><strong>Sofortige Löschung:</strong> Die erste erfolgreiche Statusabfrage mit deiner persönlichen Vorgangsnummer löscht die gespeicherte E-Mail-Adresse unmittelbar aus den zugehörigen Download-Anfragen. Es wird keine E-Mail versendet. Gesetzliche Aufbewahrungspflichten für getrennte Vertrags- oder Zahlungsdaten bleiben unberührt.</div>
     <a class="back" href="./">Zurück zur Workbook-Bibliothek</a>
   </main>
   <script>
@@ -87,9 +87,8 @@
           latestReference=result.reference||"";
           if(!latestReference)throw new Error("Die Anfrage wurde gespeichert, aber es konnte keine Vorgangsnummer ausgegeben werden. Bitte wende dich an den Kontakt im Impressum.");
           refCode.textContent=latestReference;refBox.style.display="block";
-          const deletionDate=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;
-          document.getElementById("deletion-date").textContent=deletionDate?"Voraussichtlicher Löschtermin: "+deletionDate.toLocaleDateString("de-DE"):"Automatische Löschung nach 30 Tagen vorgemerkt.";
-          requestStatus.textContent="Deine Anfrage ist eingegangen. Die automatische Löschung ist vorgemerkt.";
+          document.getElementById("deletion-date").textContent="Nächster Schritt: Vorgangsnummer unten einmal eingeben, um die E-Mail-Adresse sofort zu löschen.";
+          requestStatus.textContent="Deine Anfrage ist eingegangen. Die Löschung wird durch die erste Statusabfrage ausgeführt.";
           requestForm.reset();
         }catch(error){requestStatus.textContent=error.message||"Bitte versuche es später erneut."}
         finally{requestButton.disabled=false;requestButton.textContent="Löschung beantragen"}
@@ -106,7 +105,7 @@
       statusForm.addEventListener("submit",async(event)=>{
         event.preventDefault();
         if(!statusForm.reportValidity())return;
-        statusButton.disabled=true;statusButton.textContent="Wird geprüft …";lookupStatus.textContent="";
+        statusButton.disabled=true;statusButton.textContent="Löschung wird ausgeführt …";lookupStatus.textContent="";
         try{
           const response=await fetch(endpoint+"gig-shop-check-email-deletion",{
             method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
@@ -116,10 +115,9 @@
           if(!response.ok)throw new Error(result.error||"Der Status konnte nicht abgefragt werden.");
           const date=new Date(result.created_at);
           const processed=result.processed_at?new Date(result.processed_at):null;
-          const due=result.delete_scheduled_for?new Date(result.delete_scheduled_for):null;
-          lookupStatus.textContent=result.status_text+" · Anfrage vom "+date.toLocaleDateString("de-DE")+(due&&result.status==="pending"?" · Löschtermin ab "+due.toLocaleDateString("de-DE"):"")+(processed?" · Bearbeitet am "+processed.toLocaleDateString("de-DE"):"");
+          lookupStatus.textContent=result.status_text+" · Anfrage vom "+date.toLocaleDateString("de-DE")+(processed?" · Gelöscht am "+processed.toLocaleDateString("de-DE"):"");
         }catch(error){lookupStatus.textContent=error.message||"Bitte versuche es später erneut."}
-        finally{statusButton.disabled=false;statusButton.textContent="Status abfragen"}
+        finally{statusButton.disabled=false;statusButton.textContent="Prüfen & löschen"}
       });
     })();
   </script>
