@@ -1,0 +1,14 @@
+[
+{"s":"geld-im-griff","t":"Geld im Griff","c":"finanzen","d":"Monatsbudget, Fixkosten-Check und ein Sparziel, das zu deinem Leben passt."},
+{"s":"geldplan","t":"Geldplan","c":"finanzen","d":"Einnahmen, Abo-Check, Notgroschen, Schuldenplan und Jahresübersicht in 11 Seiten.","p":11,"n":1},
+{"s":"5-tage-sparchallenge","t":"5-Tage-Sparchallenge","c":"finanzen","d":"Fünf kurze Aufgaben für mehr Überblick und einen realistischen Sparschritt."},
+{"s":"clever-einkaufen","t":"Clever einkaufen","c":"alltag","d":"Wochenplan, Vorratscheck und sortierte Einkaufsliste für gezielteres Einkaufen."},
+{"s":"zuhause-im-griff","t":"Zuhause im Griff","c":"alltag","d":"Raumplan, flexible Wochenroutine und Vorratsübersicht."},
+{"s":"umzugs-ordner","t":"Umzugs-Ordner","c":"alltag","d":"Countdown, Budget, Ummeldungen, Zählerstände und Kartons ohne Chaos.","p":8,"n":1},
+{"s":"life-reset","t":"The Life Reset","c":"mindset","d":"Gedanken sortieren, kleine Routinen finden, mit einem machbaren 7-Tage-Plan starten."},
+{"s":"90-tage-planer","t":"90-Tage-Planer","c":"mindset","d":"Ein Hauptziel, Meilensteine, Gewohnheits-Tracker und 13 Wochen-Reviews.","p":10,"n":1},
+{"s":"weniger-ist-mehr","t":"Weniger ist mehr","c":"mindset","d":"30 kleine Impulse, um bewusster zu entscheiden und loszulassen."},
+{"s":"reiseplaner","t":"Der Reiseplaner","c":"reisen","d":"Budget, Buchungen, Packliste und Tagesideen an einem Ort."},
+{"s":"jobwechsel-planer","t":"Jobwechsel-Planer","c":"karriere","d":"Bewerbungs-Tracker, Interview-Vorbereitung und Gehaltsverhandlung.","p":10,"n":1},
+{"s":"notfallordner","t":"Notfallordner","c":"vorsorge","d":"Vollmachten, Verträge, Kontakte und Wünsche, damit Angehörige im Ernstfall alles finden.","p":14,"n":1}
+]
